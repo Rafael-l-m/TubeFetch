@@ -1,20 +1,10 @@
 # TubeFetch
 
-<br>
-
-# **Error: If you are using v3.0.0, please uninstall it and reinstall the version v2.1.0.**
-# **v3.0.0 will be temporarily unpublished.**
-
-
-<br>
-
-**It is strongly recommended to launch the application twice: once to download the required tools and again to complete the configuration. While the first launch is sufficient to initiate the download, the second launch is required for configuration.**
-
+<br><br>
 
 **TubeFetch** is a lightweight download tool for batch downloading YouTube audio and video. Users can add multiple
 download tasks at once and independently select the content, format, and quality for each task. The application
 interface is designed to be lightweight and intuitive, helping users quickly complete batch download operations.
-
 
 <br><br>
 
