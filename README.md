@@ -1,7 +1,5 @@
 # TubeFetch
 
-<br><br>
-
 **TubeFetch** is a lightweight download tool for batch downloading YouTube audio and video. Users can add multiple
 download tasks at once and independently select the content, format, and quality for each task. The application
 interface is designed to be lightweight and intuitive, helping users quickly complete batch download operations.
